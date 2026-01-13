@@ -1,2 +1,3 @@
 - [2026-01-10] Kickoff with UBC news editors; scoped 2026 overlay redesign vs. 2016/2024 versions.
 - [2026-01-12] Loaded pre-election data baselines, district profiles, and government priority area tags.
+- [2026-01-13] Built custom on-screen overlay views for live switcher integration.

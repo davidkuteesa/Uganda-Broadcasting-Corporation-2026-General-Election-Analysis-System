@@ -1,0 +1,11 @@
+{
+  "election": "Uganda General Election 2026",
+  "district": "Wakiso",
+  "government_priority_area": true,
+  "overlay_mode": "head_to_head_split",
+  "key_race": true,
+  "candidates": [
+    { "name": "Yoweri Kaguta Museveni", "party": "NRM" },
+    { "name": "Robert Kyagulanyi Ssentamu", "party": "NUP" }
+  ]
+}
