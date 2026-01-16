@@ -2,3 +2,4 @@
 - [2026-01-12] Loaded pre-election data baselines, district profiles, and government priority area tags.
 - [2026-01-13] Built custom on-screen overlay views for live switcher integration.
 - [2026-01-15] Election Day live support: Museveni vs. Kyagulanyi tracking and key races.
+- [2026-01-16] Post-poll wrap-up and live tally summary refinements with UBC newsroom.
